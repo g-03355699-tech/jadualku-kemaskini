@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panduan mula Jadualku: pasang, import jadual dan relief pertama</title>
+<meta name="description" content="Langkah demi langkah: memasang Jadualku, menyediakan sekolah, mengimport jadual aSc, menetapkan peranan, membuat relief harian, berkongsi kepada guru, sandaran dan kemas kini.">
+<meta property="og:title" content="Panduan mula Jadualku: pasang, import jadual dan relief pertama">
+<meta property="og:description" content="Langkah demi langkah: memasang Jadualku, menyediakan sekolah, mengimport jadual aSc, menetapkan peranan, membuat relief harian, berkongsi kepada guru, sandaran dan kemas kini.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://g-03355699-tech.github.io/jadualku-kemaskini/panduan.html">
+<meta property="og:image" content="https://g-03355699-tech.github.io/jadualku-kemaskini/gambar/relief.png">
+<link rel="icon" href="gambar/ikon.png">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<a class="langkau" href="#kandungan">Terus ke kandungan</a>
+
+<header class="atas padat">
+  <div class="bekas">
+    <a class="jenama" href="index.html"><img src="gambar/ikon.png" alt="" width="34" height="34">Jadualku</a>
+    <nav class="menu" aria-label="Halaman laman">
+      <a href="index.html">Pengenalan</a>
+      <a href="panduan.html" class="kini" aria-current="page">Panduan</a>
+      <a href="langganan.html">Langganan</a>
+    </nav>
+    <a class="butang utama kecil" data-muat-turun href="https://github.com/g-03355699-tech/jadualku-kemaskini/releases/latest">Muat turun</a>
+  </div>
+</header>
+
+<div class="kepala-dok">
+  <div class="bekas">
+    <span class="label">Panduan mula</span>
+    <h1>Daripada pemasangan hingga slip relief pertama</h1>
+    <p>Untuk pentadbir yang memasang Jadualku di sekolah. Ikut langkah 1 hingga 7 mengikut turutan; bahagian selepasnya boleh dibaca apabila diperlukan.</p>
+  </div>
+</div>
+
+<div class="bekas dok">
+  <nav class="isi" aria-label="Kandungan halaman">
+    <h2>Kandungan</h2>
+    <ol>
+        <li><a href="#sebelum">Sebelum mula</a></li>
+        <li><a href="#pasang">1. Memasang</a></li>
+        <li><a href="#sedia">2. Menyediakan sekolah</a></li>
+        <li><a href="#import">3. Mengimport jadual</a></li>
+        <li><a href="#peraturan">4. Peranan dan peraturan</a></li>
+        <li><a href="#admin">5. Menambah admin</a></li>
+        <li><a href="#relief">6. Relief harian</a></li>
+        <li><a href="#slip">7. Slip dan laporan</a></li>
+        <li><a href="#guru">8. Untuk guru</a></li>
+        <li><a href="#kongsi">9. Perkongsian</a></li>
+        <li><a href="#sandaran">10. Sandaran dan berpindah</a></li>
+        <li><a href="#kemas-kini">11. Kemas kini</a></li>
+        <li><a href="#lesen">12. Lesen</a></li>
+        <li><a href="#masalah">Jika ada masalah</a></li>
+    </ol>
+  </nav>
+  <main class="rencana" id="kandungan">
+
+<section>
+  <h2 id="sebelum">Sebelum mula</h2>
+  <p>Panduan ini membawa seorang pentadbir daripada memasang Jadualku hingga menghantar slip relief yang pertama, kemudian menerangkan perkongsian, sandaran, kemas kini dan lesen. Panduan penuh setiap halaman ada di dalam program: menu <strong>Tentang</strong> → <strong>Panduan</strong>.</p>
+  <table>
+    <tr><th>Komputer</th><td>Windows 10 atau 11 (64-bit), kira-kira 400 MB ruang cakera. Pilih komputer yang hidup pada waktu sekolah, cth. komputer pejabat atau komputer penolong kanan.</td></tr>
+    <tr><th>Jadual</th><td>Eksport <strong>XML</strong> daripada aSc Timetables: <strong>File → Export → aSc Timetables XML</strong>.</td></tr>
+    <tr><th>Internet</th><td>Tidak wajib. Dipakai untuk senarai cuti, kemas kini program, dan Google Sheet atau Google Drive jika sekolah menyambungkannya.</td></tr>
+    <tr><th>Masa</th><td>Kira-kira 15 minit untuk langkah 1 hingga 4.</td></tr>
+  </table>
+  <p>Tiga jenis pengguna:</p>
+  <table>
+    <tr><th>Pengguna</th><th>Log masuk</th><th>Boleh buat</th></tr>
+    <tr><td><strong>Guru dan warga sekolah</strong></td><td>Tidak perlu</td><td>Melihat dan mencetak jadual serta jadual induk, relief sendiri minggu ini, Jadual Ganti dan laporan relief bulanan.</td></tr>
+    <tr><td><strong>Admin</strong></td><td>Perlu</td><td>Menyediakan relief, slip dan laporan penuh, serta bahagian tetapan yang dibuka oleh superadmin.</td></tr>
+    <tr><td><strong>Superadmin</strong></td><td>Perlu</td><td>Semua tetapan: import jadual, sekolah, sandaran, perkongsian, kemas kini, lesen dan akaun admin.</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2 id="pasang">1. Memasang</h2>
+  <ol>
+    <li>Muat turun <code>Jadualku-Setup-&lt;versi&gt;.exe</code>: <a data-muat-turun href="https://github.com/g-03355699-tech/jadualku-kemaskini/releases/latest">muat turun versi terkini</a>.</li>
+    <li>Jalankan fail itu. Tiada hak pentadbir Windows diperlukan.</li>
+    <li>Jadualku dibuka sendiri selepas dipasang. Pintasannya ada pada Desktop dan menu Start.</li>
+  </ol>
+  <p class="makluman"><strong>Amaran "Windows protected your PC".</strong> Windows memaparkannya kerana pemasang belum ditandatangani dengan sijil berbayar. Tekan <strong>More info</strong>, kemudian <strong>Run anyway</strong>. Pastikan fail itu dimuat turun daripada laman ini atau halaman Releases di GitHub.</p>
+  <p class="nota"><strong>Jadualku terus berjalan selepas tetingkapnya ditutup</strong>, sebagai ikon di sebelah jam Windows, supaya jana automatik dan sandaran harian tidak terhenti. Klik kanan ikon itu untuk <strong>Keluar</strong>, atau untuk menghidupkan <strong>Mula bersama Windows</strong>.</p>
+</section>
+
+<section>
+  <h2 id="sedia">2. Menyediakan sekolah</h2>
+  <p>Kali pertama dibuka, Jadualku memaparkan <strong>Sediakan Jadualku</strong>.</p>
+  <figure><a class="bingkai" href="gambar/sedia.png"><img loading="lazy" src="gambar/sedia.png" width="1440" height="860" alt="Skrin Sediakan Jadualku: nama sekolah, negeri, nama penuh, nama pengguna dan kata laluan superadmin, serta pautan Berpindah dari komputer lain."></a></figure>
+  <ol>
+    <li><strong>Nama sekolah</strong>: tulis seperti yang mahu dicetak pada setiap PDF. Lesen dikeluarkan untuk nama ini.</li>
+    <li><strong>Negeri</strong>: menentukan cuti umum dan cuti sekolah yang disegerak, serta minggu persekolahan.</li>
+    <li>Isi nama penuh, nama pengguna dan kata laluan (sekurang-kurangnya 8 aksara), kemudian tekan <strong>Cipta akaun dan log masuk</strong>. Akaun ini menjadi superadmin. Catat kata laluannya.</li>
+  </ol>
+  <p class="nota"><strong>Minggu persekolahan</strong> bermula hari Isnin, atau hari Ahad di Kedah, Kelantan dan Terengganu. Semak di <strong>Tetapan → Sekolah</strong> sebelum mengimport jadual: hari pertama dalam fail aSc dibaca sebagai hari pertama minggu itu.</p>
+  <p>Berpindah daripada komputer lain? Jangan cipta akaun baharu; lihat <a href="#sandaran">Sandaran dan berpindah</a>.</p>
+</section>
+
+<section>
+  <h2 id="import">3. Mengimport jadual</h2>
+  <ol>
+    <li>Dalam aSc Timetables: <strong>File → Export → aSc Timetables XML</strong>.</li>
+    <li>Dalam Jadualku, buka <strong>Tetapan → Jadual waktu</strong>, pilih fail XML itu dan beri nama versi, cth. <em>2026 V1</em>.</li>
+    <li>Tekan <strong>Import</strong>. Bilangan guru, kelas dan bilik dipaparkan pada kad <strong>Jadual semasa</strong>.</li>
+    <li>Buka tab <strong>Jadual</strong> dan semak jadual seorang guru yang anda kenal. Jika harinya tersasar sehari, betulkan minggu persekolahan di Tetapan → Sekolah.</li>
+  </ol>
+  <figure><a class="bingkai" href="gambar/import.png"><img loading="lazy" src="gambar/import.png" width="1440" height="640" alt="Tetapan → Jadual waktu selepas import: makluman jadual diimport dan kad Jadual semasa dengan 64 guru, 25 kelas, 57 bilik dan 663 blok waktu."></a></figure>
+  <ul>
+    <li><strong>Tarikh pelaksanaan</strong> (pilihan) dicetak pada PDF jadual waktu. Isi pada kad Jadual semasa dan tekan <strong>Simpan tarikh</strong>.</li>
+    <li>Apabila jadual berubah dalam aSc, eksport dan import semula dengan nama versi baharu. Jadual lama masuk ke <strong>arkib versi</strong> dan relief yang sudah diputuskan kekal.</li>
+    <li>Untuk perubahan kecil, seperti memindahkan satu waktu, guna <strong>Ubah Jadual</strong> pada menu tanpa mengimport semula.</li>
+  </ul>
+</section>
+
+<section>
+  <h2 id="peraturan">4. Peranan dan peraturan</h2>
+  <p>Dua tetapan ini menentukan siapa yang dicadangkan sebagai guru ganti. Buat sekali, sebelum relief pertama.</p>
+  <h3>Tetapan → Guru: peranan untuk relief</h3>
+  <table>
+    <tr><th>Peranan</th><th>Dicadangkan sebagai guru ganti?</th></tr>
+    <tr><td>Guru</td><td>Ya, seperti biasa.</td></tr>
+    <tr><td>Guru Kanan</td><td>Selepas guru biasa, untuk keadaan terdesak.</td></tr>
+    <tr><td>Penolong Kanan, Pengetua</td><td>Tidak.</td></tr>
+    <tr><td>Dikecualikan</td><td>Tidak, cth. guru yang bercuti panjang.</td></tr>
+  </table>
+  <p>Pilih peranan pada setiap nama dan tekan <strong>Simpan peranan</strong>. Nama guru yang ditandakan Pengetua juga dicetak pada ruang <strong>Disahkan oleh</strong> pada PDF jadual.</p>
+  <figure><a class="bingkai" href="gambar/peranan.png"><img loading="lazy" src="gambar/peranan.png" width="1440" height="820" alt="Tetapan → Guru: kad Peranan untuk relief dengan penjelasan setiap peranan dan senarai guru."></a></figure>
+  <h3>Tetapan → Peraturan relief</h3>
+  <ul>
+    <li><strong>Had slot sehari</strong>: lalainya 8 slot (12 dalam mod peperiksaan). Guru yang akan melebihinya ditanda dan tidak dipilih secara automatik.</li>
+    <li><strong>Had slot berturutan</strong> (pilihan): bilangan slot paling banyak seorang guru bertugas berturut-turut sebelum perlu ada slot lapang. Isi 0 untuk tiada had.</li>
+    <li><strong>Waktu dua slot atau lebih</strong>: kekal satu waktu, atau dipecah supaya guru berlainan mengganti.</li>
+    <li><strong>Jana automatik</strong> (pilihan): jadual ganti hari esok disediakan sendiri pada waktu yang ditetapkan, cth. 14:00.</li>
+  </ul>
+  <p>Semak juga <strong>Tetapan → Cuti</strong>: buang cuti yang tidak berkenaan dengan sekolah, dan tambah cuti peristiwa. Pada tarikh cuti tiada relief dicari.</p>
+</section>
+
+<section>
+  <h2 id="admin">5. Menambah admin</h2>
+  <p>Jika lebih daripada seorang menyediakan relief, superadmin menambah mereka di <strong>Tetapan → Akaun</strong>.</p>
+  <ol>
+    <li>Tekan <strong>Tambah admin</strong>, cari dan pilih guru itu daripada senarai.</li>
+    <li>Nama pengguna ialah singkatan guru itu dalam huruf kecil, dan kata laluan sementara dijana sendiri. Ia dipaparkan <strong>sekali</strong>: salin dan beri kepada admin itu.</li>
+    <li>Pada log masuk pertama, admin itu mesti menukar kata laluannya sebelum boleh membuka Relief atau Tetapan.</li>
+  </ol>
+  <p>Di bawah nama setiap admin, <strong>Akses tetapan</strong> menentukan bahagian Tetapan yang boleh dilihat dan diubahnya. Admin sentiasa boleh membuat relief; mengurus akaun kekal hak superadmin.</p>
+</section>
+
+<section>
+  <h2 id="relief">6. Relief harian</h2>
+  <p>Buka tab <strong>Relief</strong>. Ia dibuka pada tarikh hari ini; tukar tarikh dengan anak panah atau medan tarikh.</p>
+  <figure><a class="bingkai" href="gambar/relief.png"><img loading="lazy" src="gambar/relief.png" width="1440" height="900" alt="Halaman Relief: guru tidak hadir di kiri, waktu yang perlu diganti dengan cadangan di tengah, dan grid semua guru di kanan."></a></figure>
+  <ol class="tangga">
+    <li>
+      <h3>Rekod guru tidak hadir</h3>
+      <p>Pada <strong>+ Guru tidak hadir</strong>, taip nama atau singkatan guru, pilih sebab, dan tekan <strong>Simpan</strong>. Lalainya sepanjang hari pada tarikh yang dibuka.</p>
+      <ul>
+        <li>Untuk sebahagian hari, tekan baris <strong>Slot tidak hadir</strong>: tekan slot mula, kemudian slot akhir.</li>
+        <li>Untuk beberapa hari, tekan baris <strong>Tarikh tidak hadir</strong>: tekan tarikh mula, kemudian tarikh akhir. Hujung minggu dan cuti tidak dikira.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Semak cadangan</h3>
+      <p>Setiap waktu yang perlu diganti disenaraikan bersama guru yang dicadangkan. Tekan satu baris untuk melihat semua guru pada grid di kanan: kuning menanda guru yang lapang pada waktu itu, merah jambu waktu dia mengajar, dan bintang cadangan sistem.</p>
+    </li>
+    <li>
+      <h3>Luluskan</h3>
+      <ul>
+        <li><strong>Lulus semua cadangan</strong> menerima semuanya sekali gus; <strong>Lulus</strong> menerima satu waktu.</li>
+        <li>Untuk memilih guru lain, tekan baris waktu itu, kemudian tekan baris guru pada grid.</li>
+        <li><strong>Pecah</strong> membahagikan waktu berganda supaya guru berlainan mengganti.</li>
+        <li><strong>Tukar</strong> mengosongkan satu keputusan; <strong>Tukar semua</strong> membatalkan relief hari itu supaya boleh dibuat semula. Rekod tidak hadir tidak dipadam.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Hantar slip</h3>
+      <p>Tekan <strong>Slip relief</strong>. Lihat bahagian seterusnya.</p>
+    </li>
+  </ol>
+  <h3>Hari yang luar biasa</h3>
+  <ul>
+    <li><strong>Kelas dikecualikan</strong>: kelas atau tingkatan yang ada program, cth. ceramah. Waktunya tidak perlu diganti dan gurunya boleh mengganti kelas lain.</li>
+    <li><strong>Mod peperiksaan</strong> (Tetapan → Peperiksaan): tingkatan yang menduduki peperiksaan diisi dahulu.</li>
+    <li><strong>Peperiksaan merentasi rehat</strong>: guru slot sebelum dan selepas rehat mengawal kelas itu semasa rehat.</li>
+    <li><strong>Staf ganti</strong>: staf bukan guru boleh dicadangkan apabila guru tidak mencukupi, pada tarikh yang dihidupkan sahaja.</li>
+    <li><strong>Guru baharu</strong> yang belum ada dalam jadual aSc boleh ditambah supaya dia juga dicadangkan.</li>
+  </ul>
+</section>
+
+<section>
+  <h2 id="slip">7. Slip dan laporan</h2>
+  <figure><a class="bingkai" href="gambar/slip.png"><img loading="lazy" src="gambar/slip.png" width="1440" height="620" alt="Slip relief: jadual penggantian, butang Muat turun PDF, Lihat PDF, Salin teks untuk WhatsApp dan Simpan PDF ke Google Drive."></a></figure>
+  <ul>
+    <li><strong>Muat turun PDF</strong> atau <strong>Lihat PDF</strong>: slip hari itu untuk dicetak atau dikongsi.</li>
+    <li><strong>Salin teks untuk WhatsApp</strong>: tampal terus dalam kumpulan WhatsApp guru.</li>
+    <li><strong>Simpan PDF ke Google Drive</strong>: jika folder Drive sudah ditetapkan di Tetapan → Peraturan relief. Jika relief berubah dan disimpan semula, fail baharu mendapat nombor versi (V2, V3) dan yang lama kekal.</li>
+    <li>Jika staf bukan guru mengganti, halaman yang sama ada <strong>Slip staf</strong> yang berasingan.</li>
+    <li><strong>Relief → Laporan bulanan</strong>: jumlah slot, siapa paling banyak mengganti, agihan beban dan sebab tidak hadir, sebagai infografik dan PDF.</li>
+  </ul>
+</section>
+
+<section>
+  <h2 id="guru">8. Untuk guru</h2>
+  <p>Guru tidak perlu akaun. Pada komputer yang memasang Jadualku, atau pada telefon sendiri apabila <a href="#kongsi">Perkongsian</a> dihidupkan:</p>
+  <ul>
+    <li><strong>Jadual</strong>: taip sebahagian nama guru, kelas atau bilik. Jadual yang pernah dibuka muncul di bawah <strong>Terakhir dilihat</strong>.</li>
+    <li>Jadual guru menunjukkan <strong>relief minggu ini</strong> dalam kotak hijau dan pada grid.</li>
+    <li><strong>Jadual Ganti</strong>: siapa mengganti siapa pada tarikh itu. Pilih nama pada <strong>Guru</strong> untuk melihat penggantian sendiri sahaja.</li>
+    <li><strong>Lihat PDF</strong> membuka jadual sebagai satu halaman A4 melintang.</li>
+  </ul>
+  <figure><a class="bingkai" href="gambar/jadual-guru.png"><img loading="lazy" src="gambar/jadual-guru.png" width="1440" height="960" alt="Jadual seorang guru dengan kotak Relief minggu ini dan grid mingguan."></a></figure>
+</section>
+
+<section>
+  <h2 id="kongsi">9. Perkongsian</h2>
+  <p>Lalainya Jadualku hanya boleh dibuka pada komputer yang memasangnya. <strong>Tetapan → Perkongsian</strong> membenarkan telefon dan komputer lain pada rangkaian yang sama, cth. Wi-Fi sekolah, membukanya dengan pelayar.</p>
+  <ol>
+    <li>Tekan <strong>Hidupkan perkongsian</strong>. Jadualku dimulakan semula dalam beberapa saat.</li>
+    <li>Jika Windows bertanya sama ada Jadualku dibenarkan menerima sambungan, pilih rangkaian persendirian (Private) dan tekan <strong>Allow</strong>. Ini ditanya sekali sahaja dan memerlukan akaun Windows yang ada hak pentadbir.</li>
+    <li>Beri guru alamat yang dipaparkan, cth. <code>http://192.168.1.20:3210</code>, atau minta mereka mengimbas kod QR pada halaman itu.</li>
+  </ol>
+  <ul>
+    <li>Tanpa log masuk, guru melihat jadual waktu, Jadual Ganti dan Laporan. Pentadbir boleh log masuk dari peranti lain seperti biasa.</li>
+    <li>Komputer itu mesti hidup dan Jadualku berjalan. Alamat itu tidak boleh dibuka dari luar rangkaian sekolah, cth. dengan data mudah alih di rumah.</li>
+    <li>Alamat boleh berubah apabila penghala memberi nombor baharu kepada komputer itu. Semak alamat terkini di halaman yang sama, atau minta juruteknik menetapkan alamat IP tetap.</li>
+    <li>Jika halaman itu juga memaparkan alamat VPN (cth. Tailscale), alamat itu hanya boleh dibuka oleh peranti yang sudah menyertai rangkaian VPN yang sama.</li>
+    <li>Suis itu hanya boleh diubah pada komputer yang memasang Jadualku: di halaman itu, atau klik kanan ikon Jadualku di sebelah jam → <strong>Kongsi dalam rangkaian sekolah</strong>.</li>
+  </ul>
+  <p class="makluman"><strong>Sambungan ini tidak disulitkan (http).</strong> Hidupkan perkongsian pada rangkaian sekolah sahaja, bukan pada Wi-Fi awam, dan elakkan log masuk sebagai pentadbir dari peranti lain pada rangkaian yang dikongsi dengan orang luar.</p>
+</section>
+
+<section>
+  <h2 id="sandaran">10. Sandaran dan berpindah</h2>
+  <p>Sekali sehari, Jadualku menyalin datanya ke folder sandaran pada komputer yang sama dan menyimpan 30 hari terakhir. <strong>Tetapan → Sandaran</strong> menunjukkan sandaran yang ada.</p>
+  <ul>
+    <li><strong>Sandar sekarang</strong> membuat sandaran serta-merta, cth. sebelum mengimport jadual baharu.</li>
+    <li><strong>Tetapkan salinan kedua</strong>: folder Google Drive (melalui skrip pada Google Sheet sekolah; langkahnya dipaparkan di halaman itu), atau folder kedua pada komputer itu, cth. folder yang disegerakkan oleh perisian storan awan. Cakera yang rosak menghilangkan data bersama sandarannya.</li>
+    <li><strong>Pulihkan sandaran ini</strong> (superadmin) menggantikan data sekarang dengan sandaran tarikh itu. Data sebelum pemulihan disimpan dalam folder <code>sebelum-pulih</code>, jadi pemulihan yang tersilap masih boleh diundur.</li>
+  </ul>
+  <p class="nota">Arkib versi jadual tidak termasuk dalam sandaran harian. Simpan fail XML asal versi lama di tempat lain juga. Pakej data di bawah mengandungi semuanya.</p>
+  <h3>Berpindah ke komputer lain</h3>
+  <ol>
+    <li>Pada komputer lama: Tetapan → Sandaran → kad <strong>Pindah ke komputer lain</strong> → <strong>Eksport pakej data</strong>. Fail ZIP itu mengandungi semua data, termasuk akaun dan lesen. Simpan dengan cermat.</li>
+    <li>Pada komputer baharu: pasang Jadualku. Pada skrin pertama, buka <strong>Berpindah dari komputer lain? Pulihkan pakej data</strong>, pilih fail itu, dan log masuk dengan akaun sedia ada.</li>
+    <li>Berhenti menggunakan Jadualku pada komputer lama. Jika sekolah menyambungkan Google Sheet, tekan <strong>Jadikan komputer ini pemasangan utama</strong> pada makluman di Tetapan komputer baharu.</li>
+  </ol>
+</section>
+
+<section>
+  <h2 id="kemas-kini">11. Kemas kini</h2>
+  <p>Jadualku mengemas kini dirinya. <strong>Tetapan → Kemas kini</strong> memaparkan versi yang dipasang dan keluaran terbaharu.</p>
+  <ul>
+    <li>Program menyemak keluaran baharu selepas bermula dan setiap beberapa jam, dan memuat turunnya di latar belakang. Komputer itu perlu ada internet.</li>
+    <li>Keluaran yang sudah dimuat turun dipasang apabila Jadualku dimulakan semula. Untuk memasang serta-merta, tekan <strong>Pasang sekarang dan mulakan semula</strong>.</li>
+    <li>Data tidak disentuh, dan satu salinannya dibuat dahulu dalam folder <code>sebelum-kemas-kini</code>.</li>
+    <li><strong>Semak sekarang</strong> menyemak serta-merta. Pemasangan automatik boleh dimatikan jika anda mahu memilih sendiri bila versi bertukar.</li>
+    <li>Tanpa internet: muat turun pemasang pada komputer lain, bawa ke komputer itu dan jalankannya. Data dikekalkan.</li>
+  </ul>
+</section>
+
+<section>
+  <h2 id="lesen">12. Lesen</h2>
+  <p>Jadualku berfungsi penuh selama 30 hari percubaan. Selepas itu sekolah memerlukan lesen tahunan, yang dipasang di <strong>Tetapan → Lesen</strong> dengan menampal teks lesen. Data sekolah tidak pernah dikunci.</p>
+  <div class="seterusnya">
+    <a class="butang utama" href="langganan.html">Cara melanggan, langkah demi langkah</a>
+  </div>
+</section>
+
+<section>
+  <h2 id="masalah">Jika ada masalah</h2>
+  <h3>Kata laluan terlupa</h3>
+  <p>Admin: minta superadmin menetapkannya semula di Tetapan → Akaun. Superadmin: pada komputer yang memasang Jadualku, klik kanan ikon Jadualku di sebelah jam dan pilih <strong>Lupa kata laluan superadmin</strong>. Satu kata laluan sementara dipaparkan sekali; log masuk dengannya dan pilih kata laluan baharu.</p>
+  <h3>Log masuk ditolak walaupun kata laluan betul</h3>
+  <p>Selepas lima kata laluan salah berturut-turut, nama pengguna itu disekat selama lima minit. Tunggu, kemudian cuba lagi.</p>
+  <h3>Hari pada jadual tersasar sehari</h3>
+  <p>Minggu persekolahan tidak sepadan dengan fail aSc. Betulkan di Tetapan → Sekolah.</p>
+  <h3>Telefon tidak dapat membuka alamat perkongsian</h3>
+  <ul>
+    <li>Telefon itu mesti pada Wi-Fi yang sama dengan komputer itu, bukan data mudah alih.</li>
+    <li>Komputer itu mesti hidup, dan ikon Jadualku ada di sebelah jam.</li>
+    <li>Jika soalan Windows Defender Firewall ditutup tanpa menekan Allow, benarkan Jadualku dalam tetapan Windows Defender Firewall.</li>
+    <li>Semak alamat terkini di Tetapan → Perkongsian; ia boleh berubah.</li>
+    <li>Sesetengah Wi-Fi sekolah menghalang peranti daripada berhubung sesama sendiri. Minta juruteknik menyemaknya.</li>
+  </ul>
+  <h3>Jadual berubah dalam aSc tetapi di Jadualku masih lama</h3>
+  <p>Jadual perlu dieksport dan diimport semula di Tetapan → Jadual waktu, atau guna Ubah Jadual untuk perubahan kecil.</p>
+  <h3>Fail XML tidak dapat diimport</h3>
+  <p>Pastikan ia dieksport sebagai <strong>aSc Timetables XML</strong>. Jika masih gagal atau jadualnya kelihatan tidak betul, hubungi pembekal dengan fail itu.</p>
+  <h3>Menghubungi pembekal</h3>
+  <p><strong>Ibrahim bin Kadri</strong>, telefon atau WhatsApp 019-300 2591, e-mel <a href="mailto:brahym@gmail.com">brahym@gmail.com</a>. Nyatakan nama sekolah dan nombor versi (tertera di sebelah nama Jadualku pada menu).</p>
+  <h3>Menyahpasang</h3>
+  <p>Settings → Apps → Jadualku → Uninstall. Data sekolah tidak dibuang; ia kekal dalam <code>%APPDATA%\Jadualku</code> sehingga folder itu dipadam dengan tangan.</p>
+</section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="bekas">
+    <div>© 2026 Ibrahim bin Kadri. Jadualku dibangunkan oleh seorang guru untuk kerja jadual ganti harian di sekolah.</div>
+    <div><a href="index.html">Pengenalan</a> · <a href="panduan.html">Panduan</a> · <a href="langganan.html">Langganan</a> · <a href="https://github.com/g-03355699-tech/jadualku-kemaskini/releases">Catatan versi</a></div>
+  </div>
+</footer>
+
+<script>
+// Pautan terus ke pemasang terkini. Tanpa skrip atau tanpa jawapan GitHub, pautan asal
+// (halaman Releases) kekal berfungsi.
+(async () => {
+  try {
+    const jawapan = await fetch("https://api.github.com/repos/g-03355699-tech/jadualku-kemaskini/releases/latest", {
+      headers: { Accept: "application/vnd.github+json" },
+    });
+    if (!jawapan.ok) return;
+    const keluaran = await jawapan.json();
+    const pemasang = (keluaran.assets || []).find((satu) => /^Jadualku-Setup-.*\.exe$/.test(satu.name));
+    if (!pemasang) return;
+    for (const pautan of document.querySelectorAll("[data-muat-turun]")) {
+      pautan.href = pemasang.browser_download_url;
+    }
+    const versi = String(keluaran.tag_name || "").replace(/^v/, "");
+    for (const tempat of document.querySelectorAll("[data-versi]")) {
+      tempat.textContent = "Versi " + versi;
+    }
+  } catch {
+    // Biarkan pautan asal.
+  }
+})();
+</script>
+</body>
+</html>

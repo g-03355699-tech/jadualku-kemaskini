@@ -6,7 +6,8 @@ Jadualku mengimport jadual yang disusun dalam aSc Timetables, memaparkannya kepa
 dan mencadangkan guru ganti yang paling sesuai setiap kali ada guru tidak hadir. Ia dipasang
 pada **satu komputer** di sekolah, dan semua datanya kekal pada komputer itu.
 
-**[Laman pengenalan](https://g-03355699-tech.github.io/jadualku-kemaskini/)** · **[Muat turun versi terkini](https://github.com/g-03355699-tech/jadualku-kemaskini/releases/latest)** ·
+**[Laman pengenalan](https://g-03355699-tech.github.io/jadualku-kemaskini/)** · **[Panduan mula](https://g-03355699-tech.github.io/jadualku-kemaskini/panduan.html)** ·
+**[Cara melanggan](https://g-03355699-tech.github.io/jadualku-kemaskini/langganan.html)** · **[Muat turun versi terkini](https://github.com/g-03355699-tech/jadualku-kemaskini/releases/latest)** ·
 [Catatan versi](https://github.com/g-03355699-tech/jadualku-kemaskini/releases)
 
 [![Halaman Relief: guru tidak hadir, cadangan guru ganti dan grid semua guru](docs/gambar/relief.png)](https://g-03355699-tech.github.io/jadualku-kemaskini/)
@@ -39,7 +40,8 @@ Senarai penuh dan gambar: [laman pengenalan](https://g-03355699-tech.github.io/j
   tidak hadir dan relief baharu, jana automatik, penghantaran ke Google Sheet, import jadual
   dan Ubah Jadual) disekat sehingga lesen dipasang.
 - **Mendapatkan lesen**: Ibrahim bin Kadri, telefon atau WhatsApp 019-300 2591, e-mel
-  brahym@gmail.com. Beri nama sekolah tepat seperti di Tetapan → Sekolah.
+  brahym@gmail.com. Beri nama sekolah tepat seperti di Tetapan → Sekolah. Langkah demi
+  langkah: [Cara melanggan](https://g-03355699-tech.github.io/jadualku-kemaskini/langganan.html).
 
 ## Apa yang diperlukan
 
@@ -66,7 +68,8 @@ Senarai penuh dan gambar: [laman pengenalan](https://g-03355699-tech.github.io/j
 2. **Import jadual**: di Tetapan → Jadual waktu, pilih fail XML aSc dan tekan Import.
 3. Semak jadual seorang guru. Jika harinya tersasar sehari, betulkan minggu persekolahan di
    Tetapan → Sekolah.
-4. Halaman **Panduan** di dalam program (menu Tentang) menerangkan selebihnya.
+4. [Panduan mula](https://g-03355699-tech.github.io/jadualku-kemaskini/panduan.html) membawa anda hingga slip relief pertama, dan halaman
+   **Panduan** di dalam program (menu Tentang) menerangkan setiap halaman.
 
 Berpindah dari komputer lain? Pada skrin pertama, buka **Berpindah dari komputer lain?
 Pulihkan pakej data** dan pilih pakej yang dieksport dari komputer lama.
