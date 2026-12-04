@@ -50,9 +50,10 @@
         <li><a href="#slip">7. Slip dan laporan</a></li>
         <li><a href="#guru">8. Untuk guru</a></li>
         <li><a href="#kongsi">9. Perkongsian</a></li>
-        <li><a href="#sandaran">10. Sandaran dan berpindah</a></li>
-        <li><a href="#kemas-kini">11. Kemas kini</a></li>
-        <li><a href="#lesen">12. Lesen</a></li>
+        <li><a href="#google">10. Google: borang dan Drive</a></li>
+        <li><a href="#sandaran">11. Sandaran dan berpindah</a></li>
+        <li><a href="#kemas-kini">12. Kemas kini</a></li>
+        <li><a href="#lesen">13. Lesen</a></li>
         <li><a href="#masalah">Jika ada masalah</a></li>
     </ol>
   </nav>
@@ -197,7 +198,7 @@
   <ul>
     <li><strong>Muat turun PDF</strong> atau <strong>Lihat PDF</strong>: slip hari itu untuk dicetak atau dikongsi.</li>
     <li><strong>Salin teks untuk WhatsApp</strong>: tampal terus dalam kumpulan WhatsApp guru.</li>
-    <li><strong>Simpan PDF ke Google Drive</strong>: jika folder Drive sudah ditetapkan di Tetapan → Peraturan relief. Jika relief berubah dan disimpan semula, fail baharu mendapat nombor versi (V2, V3) dan yang lama kekal.</li>
+    <li><strong>Simpan PDF ke Google Drive</strong>: jika folder Drive sudah ditetapkan (lihat <a href="#google">langkah 10</a>). Jika relief berubah dan disimpan semula, fail baharu mendapat nombor versi (V2, V3) dan yang lama kekal.</li>
     <li>Jika staf bukan guru mengganti, halaman yang sama ada <strong>Slip staf</strong> yang berasingan.</li>
     <li><strong>Relief → Laporan bulanan</strong>: jumlah slot, siapa paling banyak mengganti, agihan beban dan sebab tidak hadir, sebagai infografik dan PDF.</li>
   </ul>
@@ -234,11 +235,100 @@
 </section>
 
 <section>
-  <h2 id="sandaran">10. Sandaran dan berpindah</h2>
+  <h2 id="google">10. Google: borang e-Relief dan Drive</h2>
+  <p>Bahagian ini pilihan. Dengan satu akaun Google, guru melaporkan ketidakhadiran melalui <strong>borang e-Relief</strong> pada telefon mereka, jadual ganti ditulis ke satu <strong>helaian Google</strong>, dan sandaran serta PDF disimpan ke <strong>Google Drive</strong>. Tanpanya, pentadbir menambah guru tidak hadir sendiri pada halaman Relief.</p>
+  <div class="dua" style="display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:18px;align-items:start">
+    <figure><a class="bingkai" href="gambar/borang-web.png"><img loading="lazy" src="gambar/borang-web.png" width="900" height="1200" alt="Borang e-Relief pada komputer: nama guru, sebab, tarikh cuti bermula dan hingga, penganjur, tempat, sama ada relief diperlukan, muat naik dokumen, pilihan tidak sepanjang hari dengan waktu mula dan akhir, nota, dan butang Hantar borang."></a><figcaption>Borang e-Relief. Data contoh.</figcaption></figure>
+    <figure><a class="bingkai" href="gambar/borang-telefon.png"><img loading="lazy" src="gambar/borang-telefon.png" width="400" height="1560" alt="Borang e-Relief yang sama pada telefon."></a><figcaption>Pada telefon.</figcaption></figure>
+  </div>
+  <p>Jadualku menyediakan semuanya. Buka <strong>Tetapan → Google Sheet</strong> dan ikut <strong>Cara A</strong>; kira-kira 10 minit, sekali sahaja. Anda memerlukan satu akaun Google (Gmail atau akaun Google sekolah) dan pelayar web.</p>
+  <figure><a class="bingkai" href="gambar/google-pemasangan.png"><img loading="lazy" src="gambar/google-pemasangan.png" width="1440" height="1375" alt="Tetapan → Google Sheet, bahagian Pemasangan: Cara A dengan sepuluh langkah bernombor dan butang Salin skrip, Cara B untuk helaian sedia ada, dan kotak Web app URL."></a><figcaption>Langkah yang sama dipaparkan di dalam program, dengan butang Salin skrip.</figcaption></figure>
+  <ol class="tangga">
+    <li>
+      <h3>Isi e-mel Google superadmin</h3>
+      <p>Di Tetapan → Google Sheet → Pemasangan → Cara A, isi alamat e-mel Google dan tekan <strong>Simpan e-mel</strong>. Akaun itu yang akan memiliki helaian dan folder. Jika orang lain (cth. guru ICT) menjalankan langkah seterusnya dengan akaun Googlenya sendiri, folder itu dikongsi dengan alamat ini.</p>
+    </li>
+    <li>
+      <h3>Buka helaian Google yang baharu</h3>
+      <p>Dalam pelayar, log masuk ke Google dengan akaun itu, kemudian buka <a href="https://sheets.new">sheets.new</a>. Helaian kosong terbuka; namanya ditukar sendiri kemudian.</p>
+    </li>
+    <li>
+      <h3>Buka Apps Script</h3>
+      <p>Pada menu helaian itu: <strong>Extensions → Apps Script</strong> (dalam Bahasa Melayu: Sambungan → Apps Script). Tab baharu terbuka dengan kod contoh <code>function myFunction()</code>.</p>
+    </li>
+    <li>
+      <h3>Tampal skrip</h3>
+      <p>Padam semua kod contoh itu (Ctrl+A, Delete). Dalam Jadualku, tekan <strong>Salin skrip</strong>. Tampal dalam editor (Ctrl+V) dan tekan ikon <strong>Save</strong> (Ctrl+S). Skrip itu mengandungi kunci rahsia, nama sekolah dan nama guru; jangan kongsi.</p>
+    </li>
+    <li>
+      <h3>Jalankan sediakanJadualku</h3>
+      <p>Pada bar di atas editor, buka senarai fungsi (di sebelah butang Debug), pilih <code>sediakanJadualku</code>, dan tekan <strong>Run</strong>.</p>
+    </li>
+    <li>
+      <h3>Benarkan akses</h3>
+      <p>Kali pertama sahaja. Tekan <strong>Review permissions</strong>, pilih akaun Google anda, kemudian pada skrin "Google hasn't verified this app" tekan <strong>Advanced</strong> → <strong>Go to … (unsafe)</strong> → <strong>Allow</strong>.</p>
+      <p class="nota">Amaran itu muncul kerana skrip ini milik anda sendiri dan tidak disemak oleh Google. Ia hanya berjalan dalam akaun Google anda, pada helaian dan folder yang diciptanya.</p>
+    </li>
+    <li>
+      <h3>Tunggu hingga selesai</h3>
+      <p>Selepas kira-kira setengah minit, <strong>Execution log</strong> di bawah editor memaparkan "Persediaan Jadualku selesai". Jika larian terhenti dengan ralat, tekan Run sekali lagi; tiada apa-apa dicipta dua kali.</p>
+    </li>
+    <li>
+      <h3>Terbitkan web app</h3>
+      <p>Di penjuru kanan atas editor: <strong>Deploy → New deployment</strong> → ikon gear → <strong>Web app</strong>. Tetapkan Execute as: <strong>Me</strong> dan Who has access: <strong>Anyone</strong>, kemudian tekan <strong>Deploy</strong>. "Anyone" diperlukan supaya Jadualku dan guru boleh membukanya tanpa log masuk Google.</p>
+    </li>
+    <li>
+      <h3>Tampal Web app URL dalam Jadualku</h3>
+      <p>Salin <strong>Web app URL</strong> yang dipaparkan (berakhir dengan <code>/exec</code>), tampal dalam kotak <strong>Web app URL</strong> di Jadualku, dan tekan <strong>Simpan dan segerak</strong>.</p>
+    </li>
+    <li>
+      <h3>Kongsi borang dengan guru</h3>
+      <p>Dalam setengah minit, kad <strong>Borang e-Relief dan folder Google</strong> muncul. Alamat borang ialah Web app URL itu sendiri: tekan <strong>Salin pautan borang</strong> dan kongsikannya dalam kumpulan WhatsApp guru, atau paparkan kod QR.</p>
+    </li>
+  </ol>
+  <figure><a class="bingkai" href="gambar/google-bersambung.png"><img loading="lazy" src="gambar/google-bersambung.png" width="1440" height="1560" alt="Tetapan → Google Sheet selepas bersambung: status Bersambung, kad Borang e-Relief dan folder Google dengan kod QR, pautan borang, butang Salin pautan borang, dan folder bertanda Ditetapkan sendiri."></a><figcaption>Selepas bersambung. Pautan dalam gambar ini contoh sahaja.</figcaption></figure>
+  <h3>Bagaimana guru mengisi borang</h3>
+  <ul>
+    <li>Kali pertama, guru memilih namanya daripada senarai. Telefon itu mengingatnya; <strong>Tukar</strong> memilih nama lain.</li>
+    <li>Guru memilih <strong>sebab</strong>, <strong>tarikh mula dan hingga</strong>, penganjur dan tempat jika berkenaan, dan sama ada <strong>relief diperlukan</strong> (Tidak bagi jual beli kelas).</li>
+    <li><strong>Tidak sepanjang hari</strong>: tekan Ya pada jalur kuning dan pilih waktu mula dan akhir. Jadualku hanya mencari guru ganti bagi waktu itu.</li>
+    <li><strong>Dokumen sokongan</strong> (pilihan): PDF hingga 5 MB, atau gambar yang diambil dengan kamera telefon.</li>
+    <li><strong>Amaran lewat</strong> muncul bagi borang untuk hari ini atau tarikh lalu, dan borang untuk esok yang dihantar selepas waktu jana automatik. Borang itu tetap direkodkan, dengan catatan "[Dihantar lewat]".</li>
+    <li>Tab <strong>Penggantian</strong> memaparkan jadual ganti sesuatu tarikh, dan <strong>Rekod saya</strong> borang yang dihantar daripada telefon itu.</li>
+  </ul>
+  <p>Rekod borang muncul pada halaman Relief dalam Jadualku, bertanda <strong>Sheet</strong>, apabila halaman itu dibuka (paling kerap setiap 5 minit).</p>
+  <h3>Apa yang dicipta</h3>
+  <table>
+    <tr><th>Di mana</th><th>Apa</th><th>Untuk apa</th></tr>
+    <tr><td>Web app</td><td>Borang e-Relief</td><td>Halaman untuk guru: borang ketidakhadiran dan jadual ganti.</td></tr>
+    <tr><td rowspan="3">Helaian Google</td><td>Tab <code>e-Relief</code></td><td>Jawapan borang.</td></tr>
+    <tr><td>Tab <code>Penggantian</code></td><td>Jadual ganti setiap hari, ditulis oleh Jadualku.</td></tr>
+    <tr><td>Tab <code>Jadualku</code></td><td>Pautan folder, untuk rujukan.</td></tr>
+    <tr><td rowspan="5">Google Drive, folder Jadualku</td><td>Sandaran</td><td>Sandaran harian data Jadualku, dihantar sendiri.</td></tr>
+    <tr><td>Slip relief (PDF)</td><td>Butang <strong>Simpan PDF ke Google Drive</strong> pada slip.</td></tr>
+    <tr><td>Jadual waktu (PDF)</td><td>Butang <strong>Simpan ke Google Drive</strong> di halaman Jadual dan Induk.</td></tr>
+    <tr><td>XML aSc (arkib versi)</td><td>Fail XML versi lama untuk diimport ke arkib versi.</td></tr>
+    <tr><td>Dokumen sokongan</td><td>Dokumen yang dimuat naik guru melalui borang.</td></tr>
+  </table>
+  <h3>Perkara yang patut diketahui</h3>
+  <ul>
+    <li><strong>Folder diisi ke dalam tetapan dengan sendirinya</strong>, jadi sandaran harian (jadual, relief dan akaun) mula dihantar ke Google Drive sebaik bersambung. Jika tidak mahu, kosongkan folder Google Drive di Tetapan → Sandaran.</li>
+    <li><strong>Borang tidak meminta log masuk.</strong> Sesiapa yang mempunyai pautannya boleh melihat senarai nama guru, menghantar borang dan melihat jadual ganti (tanpa sebab tidak hadir). Kongsikan pautan dengan guru sahaja.</li>
+    <li>Selepas mengimport jadual baharu yang menambah atau membuang guru, tekan <strong>Kemas kini senarai nama pada borang</strong>.</li>
+    <li>Selepas mengubah waktu jadual atau waktu jana automatik, salin skrip semula, tampal, dan terbitkan sebagai <strong>New version</strong> (Deploy → Manage deployments → Edit). Alamat borang tidak berubah.</li>
+    <li>Jangan ubah tajuk lajur pada tab <code>e-Relief</code>: Jadualku dan borang mencari lajur melalui tajuk itu.</li>
+    <li>PDF slip automatik tidak dihidupkan sendiri; hidupkannya di Tetapan → Peraturan relief jika dikehendaki.</li>
+    <li>Jadualku yang menghubungi Google, bukan sebaliknya: komputer itu perlu ada internet.</li>
+  </ul>
+  <p><strong>Sekolah yang sudah ada helaian</strong> jawapan borang sendiri memakai <strong>Cara B</strong> pada halaman yang sama; borang e-Relief menulis ke helaian itu juga.</p>
+</section>
+
+<section>
+  <h2 id="sandaran">11. Sandaran dan berpindah</h2>
   <p>Sekali sehari, Jadualku menyalin datanya ke folder sandaran pada komputer yang sama dan menyimpan 30 hari terakhir. <strong>Tetapan → Sandaran</strong> menunjukkan sandaran yang ada.</p>
   <ul>
     <li><strong>Sandar sekarang</strong> membuat sandaran serta-merta, cth. sebelum mengimport jadual baharu.</li>
-    <li><strong>Tetapkan salinan kedua</strong>: folder Google Drive (melalui skrip pada Google Sheet sekolah; langkahnya dipaparkan di halaman itu), atau folder kedua pada komputer itu, cth. folder yang disegerakkan oleh perisian storan awan. Cakera yang rosak menghilangkan data bersama sandarannya.</li>
+    <li><strong>Tetapkan salinan kedua</strong>: folder Google Drive (diisi sendiri jika sekolah mengikut <a href="#google">langkah 10</a>), atau folder kedua pada komputer itu, cth. folder yang disegerakkan oleh perisian storan awan. Cakera yang rosak menghilangkan data bersama sandarannya.</li>
     <li><strong>Pulihkan sandaran ini</strong> (superadmin) menggantikan data sekarang dengan sandaran tarikh itu. Data sebelum pemulihan disimpan dalam folder <code>sebelum-pulih</code>, jadi pemulihan yang tersilap masih boleh diundur.</li>
   </ul>
   <p class="nota">Arkib versi jadual tidak termasuk dalam sandaran harian. Simpan fail XML asal versi lama di tempat lain juga. Pakej data di bawah mengandungi semuanya.</p>
@@ -251,7 +341,7 @@
 </section>
 
 <section>
-  <h2 id="kemas-kini">11. Kemas kini</h2>
+  <h2 id="kemas-kini">12. Kemas kini</h2>
   <p>Jadualku mengemas kini dirinya. <strong>Tetapan → Kemas kini</strong> memaparkan versi yang dipasang dan keluaran terbaharu.</p>
   <ul>
     <li>Program menyemak keluaran baharu selepas bermula dan setiap beberapa jam, dan memuat turunnya di latar belakang. Komputer itu perlu ada internet.</li>
@@ -263,7 +353,7 @@
 </section>
 
 <section>
-  <h2 id="lesen">12. Lesen</h2>
+  <h2 id="lesen">13. Lesen</h2>
   <p>Jadualku berfungsi penuh selama 30 hari percubaan. Selepas itu sekolah memerlukan lesen tahunan, yang dipasang di <strong>Tetapan → Lesen</strong> dengan menampal teks lesen. Data sekolah tidak pernah dikunci.</p>
   <div class="seterusnya">
     <a class="butang utama" href="langganan.html">Cara melanggan, langkah demi langkah</a>

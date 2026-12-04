@@ -23,6 +23,9 @@ Gambar daripada program yang sebenar, dengan sekolah dan nama guru rekaan.
 - **Slip relief** sebagai PDF atau teks WhatsApp, termasuk slip untuk staf bukan guru.
 - **Jadual Ganti dan laporan bulanan** yang boleh dilihat oleh semua.
 - **Mod peperiksaan**, kelas dikecualikan, staf ganti, guru baharu, dan jana automatik.
+- **Borang e-Relief** (pilihan): guru melaporkan ketidakhadiran dari telefon, termasuk tidak
+  hadir sebahagian hari dan dokumen sokongan. Borang, helaian jadual ganti dan folder Google
+  Drive untuk sandaran dan PDF disediakan dalam akaun Google sekolah sendiri.
 - **Ubah Jadual**: pindahkan satu waktu terus dalam Jadualku, tanpa mengeksport semula.
 - **Perkongsian** (pilihan): guru membuka Jadualku dengan telefon dalam rangkaian sekolah.
 - **Sandaran harian**, pakej data untuk berpindah komputer, dan **kemas kini automatik**.
