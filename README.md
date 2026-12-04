@@ -7,6 +7,7 @@ dan mencadangkan guru ganti yang paling sesuai setiap kali ada guru tidak hadir.
 pada **satu komputer** di sekolah, dan semua datanya kekal pada komputer itu.
 
 **[Laman pengenalan](https://g-03355699-tech.github.io/jadualku-kemaskini/)** · **[Panduan mula](https://g-03355699-tech.github.io/jadualku-kemaskini/panduan.html)** ·
+**[Manual penggunaan (PDF)](https://g-03355699-tech.github.io/jadualku-kemaskini/Manual-Penggunaan-Jadualku.pdf)** ·
 **[Cara melanggan](https://g-03355699-tech.github.io/jadualku-kemaskini/langganan.html)** · **[Muat turun versi terkini](https://github.com/g-03355699-tech/jadualku-kemaskini/releases/latest)** ·
 [Catatan versi](https://github.com/g-03355699-tech/jadualku-kemaskini/releases)
 
