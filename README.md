@@ -32,9 +32,10 @@ Senarai penuh dan gambar: [laman pengenalan](https://g-03355699-tech.github.io/j
 ## Lesen
 
 - **Percubaan 30 hari** dengan semua ciri, bermula sendiri apabila Jadualku dipasang.
-- **Lesen tahunan untuk satu sekolah**, terikat pada nama sekolah (bukan pada komputer). Lesen
-  ialah teks yang ditampal di Tetapan → Lesen; ia disemak oleh program itu sendiri, tanpa
-  internet. Ada tempoh ihsan 14 hari selepas tarikh tamat.
+- **Lesen untuk satu sekolah: RM200 setahun, atau RM350 untuk dua tahun.** Ia terikat pada
+  nama sekolah (bukan pada komputer). Lesen ialah teks yang ditampal di Tetapan → Lesen; ia
+  disemak oleh program itu sendiri, tanpa internet. Ada tempoh ihsan 14 hari selepas tarikh
+  tamat.
 - **Data sekolah tidak pernah dikunci.** Selepas percubaan atau lesen tamat, jadual, Jadual
   Ganti, laporan, PDF, sandaran dan eksport pakej data terus berfungsi; kerja baharu (rekod
   tidak hadir dan relief baharu, jana automatik, penghantaran ke Google Sheet, import jadual
