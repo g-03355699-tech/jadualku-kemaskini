@@ -67,6 +67,13 @@ a:focus-visible, .butang:focus-visible, summary:focus-visible { outline: 3px sol
 
 section { padding: 72px 0; }
 section.kelabu { background: var(--latar); border-top: 1px solid var(--garis); border-bottom: 1px solid var(--garis); }
+/* Jalur gelap: kenapa Jadualku dibina. Setiap kad ialah satu keadaan di sekolah dan jawapannya. */
+section.gelap { background: var(--dakwat); color: #cbd5e1; }
+section.gelap h2, section.gelap h3, section.gelap strong { color: #fff; }
+section.gelap .label { color: #34d399; }
+section.gelap .kad { background: #1e293b; border-color: #334155; }
+@media (min-width: 900px) { section.gelap .grid3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+section.gelap .kad .jawapan { margin-top: 14px; padding-top: 12px; border-top: 1px solid #334155; color: #a7f3d0; font-size: 0.95rem; }
 .kepala { max-width: 760px; margin-bottom: 36px; }
 .kepala p { font-size: 1.08rem; }
 
